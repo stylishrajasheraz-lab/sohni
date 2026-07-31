@@ -1,0 +1,6 @@
+{
+  "name": "Sohni",
+  "description": "Pakistan's first secure communication platform featuring 14-digit Sohni IDs, device approval login, end-to-end encrypted messaging, voice/video calls, and premium ID marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
